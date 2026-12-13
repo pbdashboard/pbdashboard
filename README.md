@@ -43,7 +43,7 @@ Browser bookmark bars get messy fast, and switching devices often means losing t
 | **Official Support** | [support@pbdashboard.com](mailto:support@pbdashboard.com) |
 | **Feedback** | [https://pbdashboard.com/?view=login&feedback=1](https://pbdashboard.com/?view=login&feedback=1) |
 | **Gravatar Profile** | [https://gravatar.com/observant8e14213278](https://gravatar.com/observant8e14213278) |
-| **Dev Profile** | [https://dev.to/pbdashboard/introducing-pb-dashboard-a-clean-personal-bookmark-workspace-20hg](https://dev.to/pbdashboard/introducing-pb-dashboard-a-clean-personal-bookmark-workspace-20hg) |
+| **Dev Profile** | [https://dev.to/pbdashboard](https://dev.to/pbdashboard) |
 ---
 
 *Built with care by the **PB Dashboard Team**.*
