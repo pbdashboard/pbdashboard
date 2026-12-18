@@ -5,7 +5,7 @@
 
 **[Open PB Dashboard →](https://pbdashboard.com)** · **[Explore Intro Page →](https://pbdashboard.com/intro)** · **[View on Product Hunt →](https://www.producthunt.com/products/pb-dashboard)**
 
-[https://pbdashboard.com/pb-dashboard-workspace-preview.jpg]
+<img width="1672" height="941" alt="img2" src="https://github.com/user-attachments/assets/f9dc8361-d7b5-4117-bca2-d4befad4c5a5" />
 
 ---
 
@@ -24,6 +24,8 @@ Browser bookmark bars get messy fast, and switching devices often means losing t
 - **30-Day Deleted-Data Recovery** — Built-in recovery archive and structured account safeguards protect your workspace against accidental deletion.
 - **Clean Light & Dark Themes** — Switch smoothly between light and dark modes with a collapsible compact sidebar designed for focus.
 - **Privacy-First by Design** — Your bookmarks stay yours. Protected in transit over HTTPS/TLS and at rest on Google Cloud, with zero ad tracking and clear privacy controls inside workspace settings.
+
+<img width="1672" height="941" alt="img1" src="https://github.com/user-attachments/assets/f6cfcdf5-6065-4fed-afb6-576c3c7426b9" />
 
 > **Note:** The new interactive Intro Page (`/intro`) is currently available on **Desktop** — a dedicated **Mobile Intro** experience is coming very soon. The main PB Dashboard workspace works on both desktop and mobile.
 
